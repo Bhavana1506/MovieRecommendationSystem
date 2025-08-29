@@ -4,6 +4,14 @@ __pycache__/
 *.pyo
 *.pyd
 *.pyc
+*.pkl
+# Data files
+*.csv
+*.xlsx
+*.json
+__pycache__/
+*.pyc
+
 
 # Virtual environment
 myenv/
